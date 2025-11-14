@@ -1,0 +1,21 @@
+product_id,name,category,price,created_at
+1,Product 1,Books,393.52,2022-10-30
+2,Product 2,Home,461.87,2023-08-14
+3,Product 3,Electronics,403.81,2023-05-06
+4,Product 4,Clothing,106.67,2025-08-08
+5,Product 5,Clothing,119.1,2025-11-12
+6,Product 6,Electronics,50.48,2024-04-05
+7,Product 7,Clothing,356.87,2023-08-06
+8,Product 8,Clothing,161.98,2023-12-22
+9,Product 9,Electronics,180.35,2022-11-07
+10,Product 10,Clothing,263.5,2025-12-22
+11,Product 11,Books,395.42,2022-12-18
+12,Product 12,Clothing,179.73,2025-09-24
+13,Product 13,Books,240.08,2023-07-01
+14,Product 14,Home,342.6,2023-07-15
+15,Product 15,Home,365.49,2023-11-23
+16,Product 16,Toys,411.45,2024-08-01
+17,Product 17,Clothing,358.61,2022-01-10
+18,Product 18,Electronics,476.62,2022-09-16
+19,Product 19,Books,148.61,2024-11-26
+20,Product 20,Clothing,488.85,2023-03-04
